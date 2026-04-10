@@ -1,0 +1,34 @@
+{
+    "users" : [
+        {
+            "id": 1,
+            "name": "Rishita"
+        },
+        {
+            "id": 2,
+            "name": "Sharanya"
+        },
+        {
+            "id": 3,
+            "name": "Sahaj"
+        },
+        {
+            "id": 4,
+            "name": "Manav"
+        }
+    ],
+    "location": [
+        {
+            "id": 1,
+            "loc": "Mission"
+        },
+        {
+            "id": 2,
+            "loc": "Fresh Bytes"
+        },
+        {
+            "id": 3,
+            "loc": "Cellar Market"
+        }
+    ]
+}
